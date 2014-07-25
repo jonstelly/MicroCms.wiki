@@ -1,6 +1,6 @@
 ### Documentation
-#### Getting Started
 * [Introduction](Introduction)
+* [Getting Started](GettingStarted)
 * [NuGet Packages](NuGetPackages)
 * [ASP.NET MVC Basics](AspNetMvcBasics)
 
